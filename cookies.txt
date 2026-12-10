@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+anl.sx	TRUE	/	FALSE	1999999999	slimstat_tracking_code	223822id.18ccf7363bd9ab6dc91c03e46283e3ec
+
